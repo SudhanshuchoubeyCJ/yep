@@ -1,0 +1,12 @@
+{
+  "name": "interviewcoach-ai",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_engine.mjs && node test/core.test.mjs && node test/orchestrator.test.mjs && node test/rt.test.mjs && node test/security.test.mjs && node test/zerotrust.test.mjs",
+    "build:web": "cd web && npm install && npm run build",
+    "eval": "node eval/run.mjs",
+    "check:providers": "node tools/check-providers.mjs"
+  }
+}

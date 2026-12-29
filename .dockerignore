@@ -1,0 +1,36 @@
+# Secrets and local state: never in an image layer.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/
+**/data/
+*.log
+
+# VCS, CI, infrastructure and docs are not needed at runtime.
+.git
+.gitignore
+.github
+infra
+docs
+*.md
+
+# Tests, evaluation and tooling.
+test
+tests
+test_engine.mjs
+eval
+tools
+**/*.test.*
+**/__tests__
+
+# Dependencies are installed inside the build stages, never copied from the host.
+node_modules
+**/node_modules
+web/dist
+web/.vite
+coverage
+.DS_Store
+Dockerfile
+.dockerignore
